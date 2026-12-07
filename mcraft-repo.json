@@ -1,0 +1,13 @@
+{
+    "name": "Azrael's JARVIS mods",
+    "description": "JARVIS 9001 - a friendly helper for mcraft.fun",
+    "packages": [
+        {
+            "name": "azrael.jarvis",
+            "version": "1.0.1",
+            "scriptMainUnstable": true,
+            "author": "Azrael",
+            "description": "JARVIS 9001 - a friendly HUD helper. Type 'jarvis help' in chat or press J."
+        }
+    ]
+}
